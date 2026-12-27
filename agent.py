@@ -10,6 +10,7 @@ load_dotenv()
 @tool
 def read_spec(filename: str) -> str:
     """Read a specification file from the current folder."""
+    print(f">>> Python is running read_spec({filename!r})")
     path = Path(filename).resolve()
     if path.parent != Path.cwd() or path.suffix != ".md":
         return "Error: only .md files in the current folder are allowed."
